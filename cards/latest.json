@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-27T22:22:54+00:00",
- "generated_at_et": "Fri Nov 27 05:22 PM ET",
+ "generated_at": "2026-11-28T22:34:27+00:00",
+ "generated_at_et": "Sat Nov 28 05:34 PM ET",
  "mode": "recheck",
  "paper_mode": true,
  "bankroll": 10000.0,
@@ -12,13 +12,13 @@
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -1.9% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -2.0% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 20%-45% band has edge -0.3% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 20%-45% band has edge -0.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "LONG SHOT": {
@@ -46,24 +46,300 @@
    },
    "shadow_props": {
     "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
-    "rows": []
+    "rows": [
+     {
+      "player": "Brady Russell",
+      "team": "SEA",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.0,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_SEA_SF",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Chris Manhertz",
+      "team": "NYG",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.001,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NYG_IND",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Xavier Gipson",
+      "team": "NYG",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.001,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NYG_IND",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Seydou Traore",
+      "team": "MIA",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.001,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NYJ_MIA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Reggie Gilliam",
+      "team": "NE",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.001,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NE_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Dareke Young",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.001,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Oscar Delp",
+      "team": "NO",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NO_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "DJ Herman",
+      "team": "MIA",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NYJ_MIA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Beaux Collins",
+      "team": "ATL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_ATL_MIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Luke McCaffrey",
+      "team": "WAS",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_WAS_ARI",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Evan Hull",
+      "team": "ARI",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_WAS_ARI",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Luke Farrell",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_SEA_SF",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Nick Westbrook-Ikhine",
+      "team": "IND",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.003,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NYG_IND",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jeshaun Jones",
+      "team": "MIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.003,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_ATL_MIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jacory Croskey-Merritt",
+      "team": "WAS",
+      "market": "rush_att",
+      "line": 13.5,
+      "p_over_sim": 0.003,
+      "sim_median": 5.0,
+      "game_key": "NFL_20261129_WAS_ARI",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "John Bates",
+      "team": "WAS",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.003,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_WAS_ARI",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Colson Yankoff",
+      "team": "WAS",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.003,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_WAS_ARI",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Robert Henry Jr.",
+      "team": "WAS",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.003,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_WAS_ARI",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mitchell Tinsley",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NO_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jalin Hyatt",
+      "team": "NYG",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NYG_IND",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Chris Blair",
+      "team": "ATL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_ATL_MIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Max Bredeson",
+      "team": "MIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_ATL_MIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Cade Stover",
+      "team": "HOU",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_BAL_HOU",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Theo Wease Jr.",
+      "team": "LAC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_NE_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Demarcus Robinson",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_SEA_SF",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     }
+    ]
    },
-   "flags_checked": 901
+   "flags_checked": 925
   },
   "NBA": {
    "league": "NBA",
-   "n_games": 16,
+   "n_games": 14,
    "tiers": {
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -2.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -2.0% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 20%-45% band has edge -0.1% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 20%-45% band has edge -0.4% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "LONG SHOT": {
@@ -95,7 +371,7 @@
     "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
     "rows": []
    },
-   "flags_checked": 214
+   "flags_checked": 206
   }
  },
  "disclaimer": "Probabilities, not guarantees. Paper mode: nothing here is a real wager.",
@@ -161,119 +437,119 @@
    "ok": true,
    "rows": 12,
    "note": "upcoming events",
-   "checked_at": "2026-11-27T22:22:19+00:00",
+   "checked_at": "2026-11-28T22:33:50+00:00",
    "data_as_of": null
   },
   "nfl.espn.odds": {
    "ok": true,
    "rows": 144,
    "note": "",
-   "checked_at": "2026-11-27T22:22:23+00:00",
+   "checked_at": "2026-11-28T22:33:55+00:00",
    "data_as_of": null
   },
   "nfl.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-11-27T22:22:24+00:00",
+   "checked_at": "2026-11-28T22:33:56+00:00",
    "data_as_of": null
   },
   "nfl.kalshi.moneyline": {
    "ok": true,
    "rows": 20,
    "note": "",
-   "checked_at": "2026-11-27T22:22:25+00:00",
+   "checked_at": "2026-11-28T22:33:56+00:00",
    "data_as_of": null
   },
   "nfl.espn.props": {
-   "ok": false,
-   "rows": 0,
+   "ok": true,
+   "rows": 807,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-11-27T22:22:25+00:00",
+   "checked_at": "2026-11-28T22:34:08+00:00",
    "data_as_of": null
   },
   "nba.espn.schedule": {
    "ok": true,
-   "rows": 26,
+   "rows": 21,
    "note": "upcoming events",
-   "checked_at": "2026-11-27T22:22:26+00:00",
+   "checked_at": "2026-11-28T22:34:09+00:00",
    "data_as_of": null
   },
   "nba.espn.odds": {
    "ok": true,
-   "rows": 132,
+   "rows": 72,
    "note": "",
-   "checked_at": "2026-11-27T22:22:36+00:00",
+   "checked_at": "2026-11-28T22:34:17+00:00",
    "data_as_of": null
   },
   "nba.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-11-27T22:22:37+00:00",
+   "checked_at": "2026-11-28T22:34:18+00:00",
    "data_as_of": null
   },
   "nba.kalshi.moneyline": {
    "ok": true,
-   "rows": 52,
+   "rows": 42,
    "note": "",
-   "checked_at": "2026-11-27T22:22:37+00:00",
+   "checked_at": "2026-11-28T22:34:18+00:00",
    "data_as_of": null
   },
   "nba.espn.props": {
    "ok": true,
-   "rows": 885,
+   "rows": 292,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-11-27T22:22:53+00:00",
+   "checked_at": "2026-11-28T22:34:27+00:00",
    "data_as_of": null
   },
   "nfl.espn.injuries": {
    "ok": true,
    "rows": 800,
    "note": "",
-   "checked_at": "2026-11-27T22:23:10+00:00",
+   "checked_at": "2026-11-28T22:34:39+00:00",
    "data_as_of": null
   },
   "nfl.news.google_rss": {
    "ok": true,
    "rows": 40,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-11-27T22:23:42+00:00",
+   "checked_at": "2026-11-28T22:35:11+00:00",
    "data_as_of": null
   },
   "nfl.news.league_feeds": {
    "ok": true,
    "rows": 116,
    "note": "",
-   "checked_at": "2026-11-27T22:23:43+00:00",
+   "checked_at": "2026-11-28T22:35:12+00:00",
    "data_as_of": null
   },
   "nfl.open_meteo.forecast": {
    "ok": true,
    "rows": 6,
    "note": "outdoor venues only",
-   "checked_at": "2026-11-27T22:23:10+00:00",
+   "checked_at": "2026-11-28T22:34:39+00:00",
    "data_as_of": null
   },
   "nba.espn.injuries": {
    "ok": true,
    "rows": 105,
    "note": "",
-   "checked_at": "2026-11-27T22:23:46+00:00",
+   "checked_at": "2026-11-28T22:35:14+00:00",
    "data_as_of": null
   },
   "nba.news.google_rss": {
    "ok": true,
    "rows": 40,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-11-27T22:24:14+00:00",
+   "checked_at": "2026-11-28T22:35:43+00:00",
    "data_as_of": null
   },
   "nba.news.league_feeds": {
    "ok": true,
    "rows": 86,
    "note": "",
-   "checked_at": "2026-11-27T22:24:14+00:00",
+   "checked_at": "2026-11-28T22:35:43+00:00",
    "data_as_of": null
   }
  },
