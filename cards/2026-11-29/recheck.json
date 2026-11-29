@@ -1,0 +1,557 @@
+{
+ "generated_at": "2026-11-29T22:49:48+00:00",
+ "generated_at_et": "Sun Nov 29 05:49 PM ET",
+ "mode": "recheck",
+ "paper_mode": true,
+ "bankroll": 10000.0,
+ "leagues": {
+  "NFL": {
+   "league": "NFL",
+   "n_games": 14,
+   "tiers": {
+    "SAFE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 55%-100% band has edge -2.0% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "MODERATE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 20%-45% band has edge -0.8% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "LONG SHOT": {
+     "bet": null,
+     "message": "NO LONG SHOT TODAY",
+     "reason": "best candidate in the 3%-15% band has edge -0.3% over its break-even \u2014 below the 1% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    }
+   },
+   "model": {
+    "weights": {
+     "ml_home": 0.0,
+     "spread_home": 0.0,
+     "over": 0.0
+    },
+    "feature_groups": [
+     "base",
+     "pressure_redzone",
+     "cohesion",
+     "weather",
+     "h2h"
+    ],
+    "trained_through": "2026-11-23",
+    "note": "model weight is 0 in every market: bets below come only from price differences between books (line shopping), never from the model's opinion"
+   },
+   "shadow_props": {
+    "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
+    "rows": [
+     {
+      "player": "Dareke Young",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.0,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Payne Durham",
+      "team": "TB",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Kameron Johnson",
+      "team": "TB",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Bauer Sharp",
+      "team": "TB",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.003,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Blake Whiteheart",
+      "team": "CLE",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.005,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Malachi Corley",
+      "team": "CLE",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.006,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Tylan Wallace",
+      "team": "CLE",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.007,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Brycen Tremayne",
+      "team": "CAR",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.007,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Isaiah Bond",
+      "team": "CLE",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.008,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Bryce Young",
+      "team": "CAR",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.008,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Baker Mayfield",
+      "team": "TB",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.016,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Michael Mayer",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.018,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Trevor Etienne",
+      "team": "CAR",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.022,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jerry Jeudy",
+      "team": "CLE",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.031,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Cade Otton",
+      "team": "TB",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.033,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Chris Godwin Jr.",
+      "team": "TB",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.054,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mike Washington Jr.",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.057,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.06,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Dylan Laube",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.072,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Fernando Mendoza",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.075,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Anthony Tyus III",
+      "team": "CAR",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.081,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jalen Nailor",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.083,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jack Bech",
+      "team": "LV",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.083,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261129_LV_CLE",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "John Metchie III",
+      "team": "CAR",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.096,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mitchell Evans",
+      "team": "CAR",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.096,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261130_CAR_TB",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     }
+    ]
+   },
+   "flags_checked": 866
+  },
+  "NBA": {
+   "league": "NBA",
+   "n_games": 13,
+   "tiers": {
+    "SAFE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 55%-100% band has edge -2.4% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "MODERATE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 20%-45% band has edge -0.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "LONG SHOT": {
+     "bet": null,
+     "message": "NO LONG SHOT TODAY",
+     "reason": "no single bet or same-book combination lands in the 3%-15% win-probability band with positive EV",
+     "best_candidates_considered": 0
+    }
+   },
+   "model": {
+    "weights": {
+     "ml_home": 0.0,
+     "spread_home": 0.0,
+     "over": 0.0
+    },
+    "feature_groups": [
+     "base",
+     "efficiency",
+     "style",
+     "fatigue",
+     "altitude",
+     "motivation",
+     "h2h"
+    ],
+    "trained_through": "2026-11-23",
+    "note": "model weight is 0 in every market: bets below come only from price differences between books (line shopping), never from the model's opinion"
+   },
+   "shadow_props": {
+    "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
+    "rows": []
+   },
+   "flags_checked": 186
+  }
+ },
+ "disclaimer": "Probabilities, not guarantees. Paper mode: nothing here is a real wager.",
+ "backtest": {
+  "NFL": {
+   "verdicts": [
+    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.6071 vs market 0.6071; model alone 0.6439). Edges in this market should be treated as noise.",
+    "moneyline: the model on its own is worse than the market by 0.0367 log loss.",
+    "spread: did NOT beat the no-vig closing line out of sample (final 0.6924 vs market 0.6924; model alone 0.7036). Edges in this market should be treated as noise.",
+    "spread: the model on its own is worse than the market by 0.0112 log loss.",
+    "total: did NOT beat the no-vig closing line out of sample (final 0.6930 vs market 0.6930; model alone 0.6952). Edges in this market should be treated as noise.",
+    "total: the model on its own is worse than the market by 0.0022 log loss.",
+    "No historical bets cleared the edge threshold: the model never disagreed with the close enough to act."
+   ],
+   "test_seasons": [
+    2020,
+    2026
+   ],
+   "kept_groups": [
+    "pressure_redzone",
+    "cohesion",
+    "weather",
+    "h2h"
+   ],
+   "dropped_groups": [
+    "opp_adjusted",
+    "special_teams",
+    "turnover_luck",
+    "fatigue",
+    "motivation",
+    "altitude"
+   ],
+   "generated_at": "2026-11-24T21:34:05"
+  },
+  "NBA": {
+   "verdicts": [
+    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.5807 vs market 0.5807; model alone 0.6172). Edges in this market should be treated as noise.",
+    "moneyline: the model on its own is worse than the market by 0.0366 log loss.",
+    "spread: did NOT beat the no-vig closing line out of sample (final 0.6925 vs market 0.6925; model alone 0.6947). Edges in this market should be treated as noise.",
+    "spread: the model on its own is worse than the market by 0.0022 log loss.",
+    "total: did NOT beat the no-vig closing line out of sample (final 0.6929 vs market 0.6929; model alone 0.6944). Edges in this market should be treated as noise.",
+    "total: the model on its own is worse than the market by 0.0015 log loss.",
+    "No historical bets cleared the edge threshold: the model never disagreed with the close enough to act."
+   ],
+   "test_seasons": [
+    2023,
+    2026
+   ],
+   "kept_groups": [
+    "efficiency",
+    "style",
+    "fatigue",
+    "altitude",
+    "motivation",
+    "h2h"
+   ],
+   "dropped_groups": [],
+   "generated_at": "2026-11-24T21:36:30"
+  }
+ },
+ "freshness": {
+  "nfl.espn.schedule": {
+   "ok": true,
+   "rows": 15,
+   "note": "upcoming events",
+   "checked_at": "2026-11-29T22:49:18+00:00",
+   "data_as_of": null
+  },
+  "nfl.espn.odds": {
+   "ok": true,
+   "rows": 120,
+   "note": "",
+   "checked_at": "2026-11-29T22:49:23+00:00",
+   "data_as_of": null
+  },
+  "nfl.actionnetwork.odds": {
+   "ok": false,
+   "rows": 0,
+   "note": "",
+   "checked_at": "2026-11-29T22:49:25+00:00",
+   "data_as_of": null
+  },
+  "nfl.kalshi.moneyline": {
+   "ok": true,
+   "rows": 26,
+   "note": "",
+   "checked_at": "2026-11-29T22:49:25+00:00",
+   "data_as_of": null
+  },
+  "nfl.espn.props": {
+   "ok": true,
+   "rows": 176,
+   "note": "DraftKings lines; prices not published",
+   "checked_at": "2026-11-29T22:49:27+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.schedule": {
+   "ok": true,
+   "rows": 21,
+   "note": "upcoming events",
+   "checked_at": "2026-11-29T22:49:28+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.odds": {
+   "ok": true,
+   "rows": 72,
+   "note": "",
+   "checked_at": "2026-11-29T22:49:36+00:00",
+   "data_as_of": null
+  },
+  "nba.actionnetwork.odds": {
+   "ok": false,
+   "rows": 0,
+   "note": "",
+   "checked_at": "2026-11-29T22:49:37+00:00",
+   "data_as_of": null
+  },
+  "nba.kalshi.moneyline": {
+   "ok": true,
+   "rows": 42,
+   "note": "",
+   "checked_at": "2026-11-29T22:49:37+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.props": {
+   "ok": true,
+   "rows": 407,
+   "note": "DraftKings lines; prices not published",
+   "checked_at": "2026-11-29T22:49:46+00:00",
+   "data_as_of": null
+  },
+  "nfl.espn.injuries": {
+   "ok": true,
+   "rows": 800,
+   "note": "",
+   "checked_at": "2026-11-29T22:50:11+00:00",
+   "data_as_of": null
+  },
+  "nfl.news.google_rss": {
+   "ok": true,
+   "rows": 40,
+   "note": "per-player/team queries, last 48h",
+   "checked_at": "2026-11-29T22:50:46+00:00",
+   "data_as_of": null
+  },
+  "nfl.news.league_feeds": {
+   "ok": true,
+   "rows": 116,
+   "note": "",
+   "checked_at": "2026-11-29T22:50:46+00:00",
+   "data_as_of": null
+  },
+  "nfl.open_meteo.forecast": {
+   "ok": true,
+   "rows": 9,
+   "note": "outdoor venues only",
+   "checked_at": "2026-11-29T22:50:11+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.injuries": {
+   "ok": true,
+   "rows": 102,
+   "note": "",
+   "checked_at": "2026-11-29T22:50:51+00:00",
+   "data_as_of": null
+  },
+  "nba.news.google_rss": {
+   "ok": true,
+   "rows": 40,
+   "note": "per-player/team queries, last 48h",
+   "checked_at": "2026-11-29T22:51:20+00:00",
+   "data_as_of": null
+  },
+  "nba.news.league_feeds": {
+   "ok": true,
+   "rows": 86,
+   "note": "",
+   "checked_at": "2026-11-29T22:51:20+00:00",
+   "data_as_of": null
+  }
+ },
+ "warnings": []
+}
