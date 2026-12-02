@@ -1,4 +1,342 @@
 {
- "generated_at": "2026-10-02T13:59:28+00:00",
- "headline": "No settled recommendations yet (paper mode)."
+ "generated_at": "2026-12-02T16:27:25+00:00",
+ "last_7_days": {
+  "overall": {
+   "n": 76,
+   "wins": 19,
+   "pushes": 0,
+   "units_profit": 3450.26,
+   "staked": 12252.41,
+   "roi": 0.2816,
+   "mean_clv": 0.1857,
+   "clv_n": 10,
+   "brier": 0.1399,
+   "avg_model_prob": 0.3228,
+   "hit_rate": 0.25,
+   "small_sample": true
+  },
+  "by_tier": {
+   "LONG SHOT": {
+    "n": 25,
+    "wins": 1,
+    "pushes": 0,
+    "units_profit": -996.57,
+    "staked": 3165.13,
+    "roi": -0.3149,
+    "mean_clv": null,
+    "clv_n": 0,
+    "brier": 0.0426,
+    "avg_model_prob": 0.1054,
+    "hit_rate": 0.04,
+    "small_sample": true
+   },
+   "MODERATE": {
+    "n": 34,
+    "wins": 8,
+    "pushes": 0,
+    "units_profit": 3092.93,
+    "staked": 6119.8,
+    "roi": 0.5054,
+    "mean_clv": 0.2464,
+    "clv_n": 1,
+    "brier": 0.1763,
+    "avg_model_prob": 0.3004,
+    "hit_rate": 0.2353,
+    "small_sample": true
+   },
+   "SAFE": {
+    "n": 17,
+    "wins": 10,
+    "pushes": 0,
+    "units_profit": 1353.9,
+    "staked": 2967.48,
+    "roi": 0.4562,
+    "mean_clv": 0.1789,
+    "clv_n": 9,
+    "brier": 0.2101,
+    "avg_model_prob": 0.6873,
+    "hit_rate": 0.5882,
+    "small_sample": true
+   }
+  },
+  "by_bet_type": {
+   "moneyline": {
+    "n": 2,
+    "wins": 2,
+    "pushes": 0,
+    "units_profit": 216.5,
+    "staked": 176.91,
+    "roi": 1.2238,
+    "mean_clv": 0.1168,
+    "clv_n": 2,
+    "brier": 0.2802,
+    "avg_model_prob": 0.479,
+    "hit_rate": 1.0,
+    "small_sample": true
+   },
+   "parlay": {
+    "n": 66,
+    "wins": 12,
+    "pushes": 0,
+    "units_profit": 3026.09,
+    "staked": 10608.5,
+    "roi": 0.2853,
+    "mean_clv": null,
+    "clv_n": 0,
+    "brier": 0.1297,
+    "avg_model_prob": 0.2666,
+    "hit_rate": 0.1818,
+    "small_sample": true
+   },
+   "spread": {
+    "n": 2,
+    "wins": 0,
+    "pushes": 0,
+    "units_profit": -379.52,
+    "staked": 379.52,
+    "roi": -1.0,
+    "mean_clv": 0.0471,
+    "clv_n": 2,
+    "brier": 0.3689,
+    "avg_model_prob": 0.6073,
+    "hit_rate": 0.0,
+    "small_sample": true
+   },
+   "total": {
+    "n": 6,
+    "wins": 5,
+    "pushes": 0,
+    "units_profit": 587.19,
+    "staked": 1087.48,
+    "roi": 0.54,
+    "mean_clv": 0.2549,
+    "clv_n": 6,
+    "brier": 0.1289,
+    "avg_model_prob": 0.7936,
+    "hit_rate": 0.8333,
+    "small_sample": true
+   }
+  },
+  "by_league": {
+   "NBA": {
+    "n": 36,
+    "wins": 10,
+    "pushes": 0,
+    "units_profit": 1653.82,
+    "staked": 5925.85,
+    "roi": 0.2791,
+    "mean_clv": 0.2517,
+    "clv_n": 6,
+    "brier": 0.1032,
+    "avg_model_prob": 0.3553,
+    "hit_rate": 0.2778,
+    "small_sample": true
+   },
+   "NFL": {
+    "n": 40,
+    "wins": 9,
+    "pushes": 0,
+    "units_profit": 1796.44,
+    "staked": 6326.56,
+    "roi": 0.284,
+    "mean_clv": 0.0866,
+    "clv_n": 4,
+    "brier": 0.1729,
+    "avg_model_prob": 0.2935,
+    "hit_rate": 0.225,
+    "small_sample": true
+   }
+  }
+ },
+ "all_time": {
+  "overall": {
+   "n": 76,
+   "wins": 19,
+   "pushes": 0,
+   "units_profit": 3450.26,
+   "staked": 12252.41,
+   "roi": 0.2816,
+   "mean_clv": 0.1857,
+   "clv_n": 10,
+   "brier": 0.1399,
+   "avg_model_prob": 0.3228,
+   "hit_rate": 0.25,
+   "small_sample": true
+  },
+  "by_tier": {
+   "LONG SHOT": {
+    "n": 25,
+    "wins": 1,
+    "pushes": 0,
+    "units_profit": -996.57,
+    "staked": 3165.13,
+    "roi": -0.3149,
+    "mean_clv": null,
+    "clv_n": 0,
+    "brier": 0.0426,
+    "avg_model_prob": 0.1054,
+    "hit_rate": 0.04,
+    "small_sample": true
+   },
+   "MODERATE": {
+    "n": 34,
+    "wins": 8,
+    "pushes": 0,
+    "units_profit": 3092.93,
+    "staked": 6119.8,
+    "roi": 0.5054,
+    "mean_clv": 0.2464,
+    "clv_n": 1,
+    "brier": 0.1763,
+    "avg_model_prob": 0.3004,
+    "hit_rate": 0.2353,
+    "small_sample": true
+   },
+   "SAFE": {
+    "n": 17,
+    "wins": 10,
+    "pushes": 0,
+    "units_profit": 1353.9,
+    "staked": 2967.48,
+    "roi": 0.4562,
+    "mean_clv": 0.1789,
+    "clv_n": 9,
+    "brier": 0.2101,
+    "avg_model_prob": 0.6873,
+    "hit_rate": 0.5882,
+    "small_sample": true
+   }
+  },
+  "by_bet_type": {
+   "moneyline": {
+    "n": 2,
+    "wins": 2,
+    "pushes": 0,
+    "units_profit": 216.5,
+    "staked": 176.91,
+    "roi": 1.2238,
+    "mean_clv": 0.1168,
+    "clv_n": 2,
+    "brier": 0.2802,
+    "avg_model_prob": 0.479,
+    "hit_rate": 1.0,
+    "small_sample": true
+   },
+   "parlay": {
+    "n": 66,
+    "wins": 12,
+    "pushes": 0,
+    "units_profit": 3026.09,
+    "staked": 10608.5,
+    "roi": 0.2853,
+    "mean_clv": null,
+    "clv_n": 0,
+    "brier": 0.1297,
+    "avg_model_prob": 0.2666,
+    "hit_rate": 0.1818,
+    "small_sample": true
+   },
+   "spread": {
+    "n": 2,
+    "wins": 0,
+    "pushes": 0,
+    "units_profit": -379.52,
+    "staked": 379.52,
+    "roi": -1.0,
+    "mean_clv": 0.0471,
+    "clv_n": 2,
+    "brier": 0.3689,
+    "avg_model_prob": 0.6073,
+    "hit_rate": 0.0,
+    "small_sample": true
+   },
+   "total": {
+    "n": 6,
+    "wins": 5,
+    "pushes": 0,
+    "units_profit": 587.19,
+    "staked": 1087.48,
+    "roi": 0.54,
+    "mean_clv": 0.2549,
+    "clv_n": 6,
+    "brier": 0.1289,
+    "avg_model_prob": 0.7936,
+    "hit_rate": 0.8333,
+    "small_sample": true
+   }
+  },
+  "by_league": {
+   "NBA": {
+    "n": 36,
+    "wins": 10,
+    "pushes": 0,
+    "units_profit": 1653.82,
+    "staked": 5925.85,
+    "roi": 0.2791,
+    "mean_clv": 0.2517,
+    "clv_n": 6,
+    "brier": 0.1032,
+    "avg_model_prob": 0.3553,
+    "hit_rate": 0.2778,
+    "small_sample": true
+   },
+   "NFL": {
+    "n": 40,
+    "wins": 9,
+    "pushes": 0,
+    "units_profit": 1796.44,
+    "staked": 6326.56,
+    "roi": 0.284,
+    "mean_clv": 0.0866,
+    "clv_n": 4,
+    "brier": 0.1729,
+    "avg_model_prob": 0.2935,
+    "hit_rate": 0.225,
+    "small_sample": true
+   }
+  }
+ },
+ "calibration": [
+  {
+   "pred": 0.0799,
+   "actual": 0.0,
+   "n": 12
+  },
+  {
+   "pred": 0.1289,
+   "actual": 0.0769,
+   "n": 13
+  },
+  {
+   "pred": 0.2543,
+   "actual": 0.2105,
+   "n": 19
+  },
+  {
+   "pred": 0.3502,
+   "actual": 0.1538,
+   "n": 13
+  },
+  {
+   "pred": 0.4142,
+   "actual": 1.0,
+   "n": 2
+  },
+  {
+   "pred": 0.5784,
+   "actual": 0.5556,
+   "n": 9
+  },
+  {
+   "pred": 0.6194,
+   "actual": 0.25,
+   "n": 4
+  },
+  {
+   "pred": 1.0,
+   "actual": 1.0,
+   "n": 4
+  }
+ ],
+ "headline": "All-time: 76 settled, ROI +28.2%, mean CLV +18.57% (n=10) \u2014 small sample"
 }
