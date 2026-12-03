@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T16:28:00+00:00",
- "generated_at_et": "Wed Dec 02 11:28 AM ET",
+ "generated_at": "2026-12-03T16:06:36+00:00",
+ "generated_at_et": "Thu Dec 03 11:06 AM ET",
  "mode": "full",
  "paper_mode": true,
  "bankroll": 12767.63,
@@ -12,7 +12,7 @@
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -2.0% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -2.1% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
@@ -24,7 +24,7 @@
     "LONG SHOT": {
      "bet": null,
      "message": "NO LONG SHOT TODAY",
-     "reason": "best candidate in the 3%-15% band has edge -0.3% over its break-even \u2014 below the 1% threshold; nothing is forced",
+     "reason": "best candidate in the 3%-15% band has edge +0.1% over its break-even \u2014 below the 1% threshold; nothing is forced",
      "best_candidates_considered": 0
     }
    },
@@ -54,8 +54,19 @@
       "team": "LA",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.003,
+      "p_over_sim": 0.002,
       "sim_median": 0.0,
+      "game_key": "NFL_20261203_KC_LA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Emmett Johnson",
+      "team": "KC",
+      "market": "rush_att",
+      "line": 5.5,
+      "p_over_sim": 0.997,
+      "sim_median": 17.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
       "price": "not published (assumed -110)"
@@ -83,22 +94,11 @@
       "price": "not published (assumed -110)"
      },
      {
-      "player": "Emmett Johnson",
+      "player": "Jaydn Ott",
       "team": "KC",
-      "market": "rush_att",
-      "line": 6.5,
-      "p_over_sim": 0.992,
-      "sim_median": 17.0,
-      "game_key": "NFL_20261203_KC_LA",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Ronnie Rivers",
-      "team": "LA",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.008,
+      "p_over_sim": 0.006,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -109,26 +109,15 @@
       "team": "LA",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.008,
+      "p_over_sim": 0.007,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
       "price": "not published (assumed -110)"
      },
      {
-      "player": "Jalen Royals",
-      "team": "KC",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.008,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261203_KC_LA",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Jaydn Ott",
-      "team": "KC",
+      "player": "Ronnie Rivers",
+      "team": "LA",
       "market": "anytime_td",
       "line": NaN,
       "p_over_sim": 0.009,
@@ -142,7 +131,7 @@
       "team": "KC",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.014,
+      "p_over_sim": 0.015,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -153,19 +142,8 @@
       "team": "LA",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.021,
+      "p_over_sim": 0.02,
       "sim_median": 0.0,
-      "game_key": "NFL_20261203_KC_LA",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Emmett Johnson",
-      "team": "KC",
-      "market": "rush_rec_yds",
-      "line": 41.5,
-      "p_over_sim": 0.973,
-      "sim_median": 108.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
       "price": "not published (assumed -110)"
@@ -175,8 +153,8 @@
       "team": "KC",
       "market": "rush_yds",
       "line": 22.5,
-      "p_over_sim": 0.971,
-      "sim_median": 76.0,
+      "p_over_sim": 0.972,
+      "sim_median": 77.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
       "price": "not published (assumed -110)"
@@ -186,8 +164,19 @@
       "team": "LA",
       "market": "receptions",
       "line": 1.5,
-      "p_over_sim": 0.035,
+      "p_over_sim": 0.031,
       "sim_median": 0.0,
+      "game_key": "NFL_20261203_KC_LA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Emmett Johnson",
+      "team": "KC",
+      "market": "rush_rec_yds",
+      "line": 43.5,
+      "p_over_sim": 0.969,
+      "sim_median": 107.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
       "price": "not published (assumed -110)"
@@ -197,7 +186,7 @@
       "team": "LA",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.081,
+      "p_over_sim": 0.082,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -208,29 +197,7 @@
       "team": "KC",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.085,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261203_KC_LA",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Josh Downs",
-      "team": "KC",
-      "market": "receptions",
-      "line": 3.5,
-      "p_over_sim": 0.089,
-      "sim_median": 1.0,
-      "game_key": "NFL_20261203_KC_LA",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Colby Parkinson",
-      "team": "LA",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.091,
+      "p_over_sim": 0.087,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -241,7 +208,7 @@
       "team": "KC",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.093,
+      "p_over_sim": 0.088,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -250,6 +217,17 @@
      {
       "player": "Josh Downs",
       "team": "KC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.092,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261203_KC_LA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Colby Parkinson",
+      "team": "LA",
       "market": "anytime_td",
       "line": NaN,
       "p_over_sim": 0.094,
@@ -263,7 +241,7 @@
       "team": "KC",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.096,
+      "p_over_sim": 0.097,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -274,18 +252,7 @@
       "team": "LA",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.099,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261203_KC_LA",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Rashee Rice",
-      "team": "KC",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.107,
+      "p_over_sim": 0.098,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -296,8 +263,30 @@
       "team": "KC",
       "market": "anytime_td",
       "line": NaN,
-      "p_over_sim": 0.107,
+      "p_over_sim": 0.101,
       "sim_median": 0.0,
+      "game_key": "NFL_20261203_KC_LA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Rashee Rice",
+      "team": "KC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.108,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261203_KC_LA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Josh Downs",
+      "team": "KC",
+      "market": "receptions",
+      "line": 3.5,
+      "p_over_sim": 0.109,
+      "sim_median": 2.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
       "price": "not published (assumed -110)"
@@ -307,7 +296,7 @@
       "team": "LA",
       "market": "rec_yds",
       "line": 11.5,
-      "p_over_sim": 0.126,
+      "p_over_sim": 0.123,
       "sim_median": 0.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
@@ -318,30 +307,41 @@
       "team": "KC",
       "market": "rush_att",
       "line": 2.5,
-      "p_over_sim": 0.861,
+      "p_over_sim": 0.863,
       "sim_median": 5.0,
+      "game_key": "NFL_20261203_KC_LA",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Matthew Stafford",
+      "team": "LA",
+      "market": "rush_yds",
+      "line": 0.5,
+      "p_over_sim": 0.862,
+      "sim_median": 12.0,
       "game_key": "NFL_20261203_KC_LA",
       "book": "draftkings",
       "price": "not published (assumed -110)"
      }
     ]
    },
-   "flags_checked": 919
+   "flags_checked": 948
   },
   "NBA": {
    "league": "NBA",
-   "n_games": 11,
+   "n_games": 3,
    "tiers": {
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -2.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -2.9% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 20%-45% band has edge -0.1% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 20%-45% band has edge -0.4% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "LONG SHOT": {
@@ -368,7 +368,7 @@
     "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
     "rows": []
    },
-   "flags_checked": 284
+   "flags_checked": 246
   }
  },
  "disclaimer": "Probabilities, not guarantees. Paper mode: nothing here is a real wager.",
@@ -433,121 +433,121 @@
  "freshness": {
   "nfl.espn.schedule": {
    "ok": true,
-   "rows": 14,
+   "rows": 15,
    "note": "upcoming events",
-   "checked_at": "2026-12-02T16:27:29+00:00",
+   "checked_at": "2026-12-03T16:06:17+00:00",
    "data_as_of": null
   },
   "nfl.espn.odds": {
    "ok": true,
-   "rows": 168,
+   "rows": 180,
    "note": "",
-   "checked_at": "2026-12-02T16:27:34+00:00",
+   "checked_at": "2026-12-03T16:06:23+00:00",
    "data_as_of": null
   },
   "nfl.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-12-02T16:27:35+00:00",
+   "checked_at": "2026-12-03T16:06:24+00:00",
    "data_as_of": null
   },
   "nfl.kalshi.moneyline": {
    "ok": true,
-   "rows": 24,
+   "rows": 26,
    "note": "",
-   "checked_at": "2026-12-02T16:27:35+00:00",
+   "checked_at": "2026-12-03T16:06:24+00:00",
    "data_as_of": null
   },
   "nfl.espn.props": {
    "ok": true,
-   "rows": 84,
+   "rows": 99,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-12-02T16:27:37+00:00",
+   "checked_at": "2026-12-03T16:06:25+00:00",
    "data_as_of": null
   },
   "nba.espn.schedule": {
    "ok": true,
-   "rows": 16,
+   "rows": 7,
    "note": "upcoming events",
-   "checked_at": "2026-12-02T16:27:38+00:00",
+   "checked_at": "2026-12-03T16:06:27+00:00",
    "data_as_of": null
   },
   "nba.espn.odds": {
    "ok": true,
-   "rows": 156,
+   "rows": 84,
    "note": "",
-   "checked_at": "2026-12-02T16:27:44+00:00",
+   "checked_at": "2026-12-03T16:06:29+00:00",
    "data_as_of": null
   },
   "nba.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-12-02T16:27:45+00:00",
+   "checked_at": "2026-12-03T16:06:30+00:00",
    "data_as_of": null
   },
   "nba.kalshi.moneyline": {
    "ok": true,
-   "rows": 32,
+   "rows": 14,
    "note": "",
-   "checked_at": "2026-12-02T16:27:45+00:00",
+   "checked_at": "2026-12-03T16:06:30+00:00",
    "data_as_of": null
   },
   "nba.espn.props": {
    "ok": true,
-   "rows": 754,
+   "rows": 220,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-12-02T16:27:59+00:00",
+   "checked_at": "2026-12-03T16:06:35+00:00",
    "data_as_of": null
   },
   "nfl.espn.injuries": {
    "ok": true,
    "rows": 800,
    "note": "",
-   "checked_at": "2026-12-02T16:28:16+00:00",
+   "checked_at": "2026-12-03T16:06:57+00:00",
    "data_as_of": null
   },
   "nfl.news.google_rss": {
    "ok": true,
-   "rows": 68,
+   "rows": 67,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-12-02T16:29:14+00:00",
+   "checked_at": "2026-12-03T16:07:54+00:00",
    "data_as_of": null
   },
   "nfl.news.league_feeds": {
    "ok": true,
    "rows": 116,
    "note": "",
-   "checked_at": "2026-12-02T16:29:14+00:00",
+   "checked_at": "2026-12-03T16:07:54+00:00",
    "data_as_of": null
   },
   "nfl.open_meteo.forecast": {
    "ok": true,
    "rows": 9,
    "note": "outdoor venues only",
-   "checked_at": "2026-12-02T16:28:16+00:00",
+   "checked_at": "2026-12-03T16:06:56+00:00",
    "data_as_of": null
   },
   "nba.espn.injuries": {
    "ok": true,
-   "rows": 101,
+   "rows": 108,
    "note": "",
-   "checked_at": "2026-12-02T16:29:17+00:00",
+   "checked_at": "2026-12-03T16:07:58+00:00",
    "data_as_of": null
   },
   "nba.news.google_rss": {
    "ok": true,
-   "rows": 61,
+   "rows": 20,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-12-02T16:30:06+00:00",
+   "checked_at": "2026-12-03T16:08:14+00:00",
    "data_as_of": null
   },
   "nba.news.league_feeds": {
    "ok": true,
    "rows": 86,
    "note": "",
-   "checked_at": "2026-12-02T16:30:06+00:00",
+   "checked_at": "2026-12-03T16:08:14+00:00",
    "data_as_of": null
   }
  },
