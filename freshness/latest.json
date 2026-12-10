@@ -3,70 +3,70 @@
   "ok": true,
   "rows": 16,
   "note": "upcoming events",
-  "checked_at": "2026-12-10T06:23:41+00:00",
+  "checked_at": "2026-12-10T09:04:33+00:00",
   "data_as_of": null
  },
  "nfl.espn.odds": {
   "ok": true,
   "rows": 192,
   "note": "",
-  "checked_at": "2026-12-10T06:23:47+00:00",
+  "checked_at": "2026-12-10T09:04:39+00:00",
   "data_as_of": null
  },
  "nfl.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-10T06:23:49+00:00",
+  "checked_at": "2026-12-10T09:04:40+00:00",
   "data_as_of": null
  },
  "nfl.kalshi.moneyline": {
   "ok": true,
   "rows": 30,
   "note": "",
-  "checked_at": "2026-12-10T06:23:49+00:00",
+  "checked_at": "2026-12-10T09:04:41+00:00",
   "data_as_of": null
  },
  "nfl.espn.props": {
   "ok": true,
-  "rows": 85,
+  "rows": 89,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-10T06:23:50+00:00",
+  "checked_at": "2026-12-10T09:04:42+00:00",
   "data_as_of": null
  },
  "nba.espn.schedule": {
   "ok": true,
   "rows": 22,
   "note": "upcoming events",
-  "checked_at": "2026-12-10T06:23:52+00:00",
+  "checked_at": "2026-12-10T09:04:43+00:00",
   "data_as_of": null
  },
  "nba.espn.odds": {
   "ok": true,
   "rows": 168,
   "note": "",
-  "checked_at": "2026-12-10T06:24:00+00:00",
+  "checked_at": "2026-12-10T09:04:51+00:00",
   "data_as_of": null
  },
  "nba.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-10T06:24:02+00:00",
+  "checked_at": "2026-12-10T09:04:52+00:00",
   "data_as_of": null
  },
  "nba.kalshi.moneyline": {
   "ok": true,
   "rows": 44,
   "note": "",
-  "checked_at": "2026-12-10T06:24:02+00:00",
+  "checked_at": "2026-12-10T09:04:52+00:00",
   "data_as_of": null
  },
  "nba.espn.props": {
   "ok": true,
-  "rows": 932,
+  "rows": 943,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-10T06:24:18+00:00",
+  "checked_at": "2026-12-10T09:05:07+00:00",
   "data_as_of": null
  },
  "nfl.espn.injuries": {
