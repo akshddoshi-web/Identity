@@ -1,72 +1,72 @@
 {
  "nfl.espn.schedule": {
   "ok": true,
-  "rows": 29,
+  "rows": 16,
   "note": "upcoming events",
-  "checked_at": "2026-12-13T08:55:24+00:00",
+  "checked_at": "2026-12-14T04:38:30+00:00",
   "data_as_of": null
  },
  "nfl.espn.odds": {
   "ok": true,
-  "rows": 348,
+  "rows": 180,
   "note": "",
-  "checked_at": "2026-12-13T08:55:36+00:00",
+  "checked_at": "2026-12-14T04:38:36+00:00",
   "data_as_of": null
  },
  "nfl.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-13T08:55:38+00:00",
+  "checked_at": "2026-12-14T04:38:38+00:00",
   "data_as_of": null
  },
  "nfl.kalshi.moneyline": {
   "ok": true,
-  "rows": 52,
+  "rows": 26,
   "note": "",
-  "checked_at": "2026-12-13T08:55:39+00:00",
+  "checked_at": "2026-12-14T04:38:38+00:00",
   "data_as_of": null
  },
  "nfl.espn.props": {
   "ok": true,
-  "rows": 1137,
+  "rows": 87,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-13T08:55:54+00:00",
+  "checked_at": "2026-12-14T04:38:40+00:00",
   "data_as_of": null
  },
  "nba.espn.schedule": {
   "ok": true,
-  "rows": 19,
+  "rows": 13,
   "note": "upcoming events",
-  "checked_at": "2026-12-13T08:55:55+00:00",
+  "checked_at": "2026-12-14T04:38:41+00:00",
   "data_as_of": null
  },
  "nba.espn.odds": {
   "ok": true,
-  "rows": 72,
+  "rows": 84,
   "note": "",
-  "checked_at": "2026-12-13T08:56:02+00:00",
+  "checked_at": "2026-12-14T04:38:46+00:00",
   "data_as_of": null
  },
  "nba.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-13T08:56:04+00:00",
+  "checked_at": "2026-12-14T04:38:47+00:00",
   "data_as_of": null
  },
  "nba.kalshi.moneyline": {
   "ok": true,
-  "rows": 38,
+  "rows": 26,
   "note": "",
-  "checked_at": "2026-12-13T08:56:04+00:00",
+  "checked_at": "2026-12-14T04:38:47+00:00",
   "data_as_of": null
  },
  "nba.espn.props": {
   "ok": true,
-  "rows": 331,
+  "rows": 148,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-13T08:56:11+00:00",
+  "checked_at": "2026-12-14T04:38:53+00:00",
   "data_as_of": null
  },
  "nfl.espn.injuries": {
