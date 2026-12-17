@@ -3,70 +3,70 @@
   "ok": true,
   "rows": 16,
   "note": "upcoming events",
-  "checked_at": "2026-12-16T21:57:04+00:00",
+  "checked_at": "2026-12-17T01:38:41+00:00",
   "data_as_of": null
  },
  "nfl.espn.odds": {
   "ok": true,
   "rows": 192,
   "note": "",
-  "checked_at": "2026-12-16T21:57:10+00:00",
+  "checked_at": "2026-12-17T01:38:47+00:00",
   "data_as_of": null
  },
  "nfl.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-16T21:57:12+00:00",
+  "checked_at": "2026-12-17T01:38:49+00:00",
   "data_as_of": null
  },
  "nfl.kalshi.moneyline": {
   "ok": true,
   "rows": 28,
   "note": "",
-  "checked_at": "2026-12-16T21:57:12+00:00",
+  "checked_at": "2026-12-17T01:38:49+00:00",
   "data_as_of": null
  },
  "nfl.espn.props": {
   "ok": true,
   "rows": 85,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-16T21:57:13+00:00",
+  "checked_at": "2026-12-17T01:38:51+00:00",
   "data_as_of": null
  },
  "nba.espn.schedule": {
   "ok": true,
-  "rows": 28,
+  "rows": 17,
   "note": "upcoming events",
-  "checked_at": "2026-12-16T21:57:14+00:00",
+  "checked_at": "2026-12-17T01:38:52+00:00",
   "data_as_of": null
  },
  "nba.espn.odds": {
   "ok": true,
-  "rows": 156,
+  "rows": 24,
   "note": "",
-  "checked_at": "2026-12-16T21:57:24+00:00",
+  "checked_at": "2026-12-17T01:38:58+00:00",
   "data_as_of": null
  },
  "nba.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-16T21:57:26+00:00",
+  "checked_at": "2026-12-17T01:39:00+00:00",
   "data_as_of": null
  },
  "nba.kalshi.moneyline": {
   "ok": true,
-  "rows": 56,
+  "rows": 34,
   "note": "",
-  "checked_at": "2026-12-16T21:57:26+00:00",
+  "checked_at": "2026-12-17T01:39:00+00:00",
   "data_as_of": null
  },
  "nba.espn.props": {
   "ok": true,
-  "rows": 930,
+  "rows": 151,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-16T21:57:45+00:00",
+  "checked_at": "2026-12-17T01:39:04+00:00",
   "data_as_of": null
  },
  "nfl.espn.injuries": {
