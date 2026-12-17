@@ -1,0 +1,557 @@
+{
+ "generated_at": "2026-12-17T23:57:09+00:00",
+ "generated_at_et": "Thu Dec 17 06:57 PM ET",
+ "mode": "recheck",
+ "paper_mode": true,
+ "bankroll": 12767.63,
+ "leagues": {
+  "NFL": {
+   "league": "NFL",
+   "n_games": 16,
+   "tiers": {
+    "SAFE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 55%-100% band has edge -1.4% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "MODERATE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 20%-45% band has edge -0.1% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "LONG SHOT": {
+     "bet": null,
+     "message": "NO LONG SHOT TODAY",
+     "reason": "best candidate in the 3%-15% band has edge +0.2% over its break-even \u2014 below the 1% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    }
+   },
+   "model": {
+    "weights": {
+     "ml_home": 0.0,
+     "spread_home": 0.0,
+     "over": 0.0
+    },
+    "feature_groups": [
+     "base",
+     "opp_adjusted",
+     "pressure_redzone",
+     "fatigue",
+     "cohesion",
+     "weather",
+     "h2h"
+    ],
+    "trained_through": "2026-12-14",
+    "note": "model weight is 0 in every market: bets below come only from price differences between books (line shopping), never from the model's opinion"
+   },
+   "shadow_props": {
+    "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
+    "rows": [
+     {
+      "player": "Jordan James",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.004,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Demarcus Robinson",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.006,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "KeAndre Lambert-Smith",
+      "team": "LAC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.015,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Charlie Kolar",
+      "team": "LAC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.022,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "David Njoku",
+      "team": "LAC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.026,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Keaton Mitchell",
+      "team": "LAC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.038,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Luke Farrell",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.099,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Brock Purdy",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.11,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jordan Watkins",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.113,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mike Evans",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.118,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Keenan Allen",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.124,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Derius Davis",
+      "team": "LAC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.125,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Ladd McConkey",
+      "team": "LAC",
+      "market": "receptions",
+      "line": 5.5,
+      "p_over_sim": 0.17,
+      "sim_median": 4.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Omarion Hampton",
+      "team": "LAC",
+      "market": "rush_att",
+      "line": 14.5,
+      "p_over_sim": 0.799,
+      "sim_median": 19.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Deebo Samuel Sr.",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.208,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mike Evans",
+      "team": "SF",
+      "market": "receptions",
+      "line": 3.5,
+      "p_over_sim": 0.216,
+      "sim_median": 2.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Omarion Hampton",
+      "team": "LAC",
+      "market": "rush_yds",
+      "line": 55.5,
+      "p_over_sim": 0.75,
+      "sim_median": 77.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Quentin Johnston",
+      "team": "LAC",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.26,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Kaelon Black",
+      "team": "SF",
+      "market": "rush_att",
+      "line": 8.5,
+      "p_over_sim": 0.264,
+      "sim_median": 7.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "David Njoku",
+      "team": "LAC",
+      "market": "receptions",
+      "line": 2.5,
+      "p_over_sim": 0.273,
+      "sim_median": 2.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Kaelon Black",
+      "team": "SF",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.275,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Omarion Hampton",
+      "team": "LAC",
+      "market": "rush_rec_yds",
+      "line": 68.5,
+      "p_over_sim": 0.724,
+      "sim_median": 88.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mike Evans",
+      "team": "SF",
+      "market": "rec_yds",
+      "line": 53.5,
+      "p_over_sim": 0.279,
+      "sim_median": 32.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Deebo Samuel Sr.",
+      "team": "SF",
+      "market": "receptions",
+      "line": 3.5,
+      "p_over_sim": 0.288,
+      "sim_median": 2.0,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Ladd McConkey",
+      "team": "LAC",
+      "market": "rec_yds",
+      "line": 66.5,
+      "p_over_sim": 0.291,
+      "sim_median": 45.5,
+      "game_key": "NFL_20261217_SF_LAC",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     }
+    ]
+   },
+   "flags_checked": 945
+  },
+  "NBA": {
+   "league": "NBA",
+   "n_games": 15,
+   "tiers": {
+    "SAFE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 55%-100% band has edge -1.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "MODERATE": {
+     "bet": null,
+     "message": "NO BET",
+     "reason": "best candidate in the 20%-45% band has edge +0.4% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "best_candidates_considered": 0
+    },
+    "LONG SHOT": {
+     "bet": null,
+     "message": "NO LONG SHOT TODAY",
+     "reason": "no single bet or same-book combination lands in the 3%-15% win-probability band with positive EV",
+     "best_candidates_considered": 0
+    }
+   },
+   "model": {
+    "weights": {
+     "ml_home": 0.0,
+     "spread_home": 0.0,
+     "over": 0.0
+    },
+    "feature_groups": [
+     "base",
+     "style",
+     "motivation",
+     "h2h"
+    ],
+    "trained_through": "2026-12-15",
+    "note": "model weight is 0 in every market: bets below come only from price differences between books (line shopping), never from the model's opinion"
+   },
+   "shadow_props": {
+    "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
+    "rows": []
+   },
+   "flags_checked": 439
+  }
+ },
+ "disclaimer": "Probabilities, not guarantees. Paper mode: nothing here is a real wager.",
+ "backtest": {
+  "NFL": {
+   "verdicts": [
+    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.6069 vs market 0.6069; model alone 0.6436). Edges in this market should be treated as noise.",
+    "moneyline: the model on its own is worse than the market by 0.0367 log loss.",
+    "spread: did NOT beat the no-vig closing line out of sample (final 0.6923 vs market 0.6923; model alone 0.7058). Edges in this market should be treated as noise.",
+    "spread: the model on its own is worse than the market by 0.0136 log loss.",
+    "total: did NOT beat the no-vig closing line out of sample (final 0.6930 vs market 0.6930; model alone 0.6971). Edges in this market should be treated as noise.",
+    "total: the model on its own is worse than the market by 0.0041 log loss.",
+    "No historical bets cleared the edge threshold: the model never disagreed with the close enough to act."
+   ],
+   "test_seasons": [
+    2020,
+    2026
+   ],
+   "kept_groups": [
+    "opp_adjusted",
+    "pressure_redzone",
+    "fatigue",
+    "cohesion",
+    "weather",
+    "h2h"
+   ],
+   "dropped_groups": [
+    "special_teams",
+    "turnover_luck",
+    "motivation",
+    "altitude"
+   ],
+   "generated_at": "2026-12-16T05:02:57"
+  },
+  "NBA": {
+   "verdicts": [
+    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.5830 vs market 0.5830; model alone 0.6167). Edges in this market should be treated as noise.",
+    "moneyline: the model on its own is worse than the market by 0.0337 log loss.",
+    "spread: did NOT beat the no-vig closing line out of sample (final 0.6925 vs market 0.6925; model alone 0.6942). Edges in this market should be treated as noise.",
+    "spread: the model on its own is worse than the market by 0.0017 log loss.",
+    "total: did NOT beat the no-vig closing line out of sample (final 0.6928 vs market 0.6928; model alone 0.6961). Edges in this market should be treated as noise.",
+    "total: the model on its own is worse than the market by 0.0033 log loss.",
+    "No historical bets cleared the edge threshold: the model never disagreed with the close enough to act."
+   ],
+   "test_seasons": [
+    2023,
+    2026
+   ],
+   "kept_groups": [
+    "style",
+    "motivation",
+    "h2h"
+   ],
+   "dropped_groups": [
+    "efficiency",
+    "fatigue",
+    "altitude"
+   ],
+   "generated_at": "2026-12-16T05:05:25"
+  }
+ },
+ "freshness": {
+  "nfl.espn.schedule": {
+   "ok": true,
+   "rows": 17,
+   "note": "upcoming events",
+   "checked_at": "2026-12-17T23:56:41+00:00",
+   "data_as_of": null
+  },
+  "nfl.espn.odds": {
+   "ok": true,
+   "rows": 204,
+   "note": "",
+   "checked_at": "2026-12-17T23:56:47+00:00",
+   "data_as_of": null
+  },
+  "nfl.actionnetwork.odds": {
+   "ok": false,
+   "rows": 0,
+   "note": "",
+   "checked_at": "2026-12-17T23:56:49+00:00",
+   "data_as_of": null
+  },
+  "nfl.kalshi.moneyline": {
+   "ok": true,
+   "rows": 30,
+   "note": "",
+   "checked_at": "2026-12-17T23:56:49+00:00",
+   "data_as_of": null
+  },
+  "nfl.espn.props": {
+   "ok": true,
+   "rows": 87,
+   "note": "DraftKings lines; prices not published",
+   "checked_at": "2026-12-17T23:56:51+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.schedule": {
+   "ok": true,
+   "rows": 19,
+   "note": "upcoming events",
+   "checked_at": "2026-12-17T23:56:52+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.odds": {
+   "ok": true,
+   "rows": 120,
+   "note": "",
+   "checked_at": "2026-12-17T23:56:59+00:00",
+   "data_as_of": null
+  },
+  "nba.actionnetwork.odds": {
+   "ok": false,
+   "rows": 0,
+   "note": "",
+   "checked_at": "2026-12-17T23:57:00+00:00",
+   "data_as_of": null
+  },
+  "nba.kalshi.moneyline": {
+   "ok": true,
+   "rows": 38,
+   "note": "",
+   "checked_at": "2026-12-17T23:57:00+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.props": {
+   "ok": true,
+   "rows": 265,
+   "note": "DraftKings lines; prices not published",
+   "checked_at": "2026-12-17T23:57:08+00:00",
+   "data_as_of": null
+  },
+  "nfl.espn.injuries": {
+   "ok": true,
+   "rows": 800,
+   "note": "",
+   "checked_at": "2026-12-17T23:57:23+00:00",
+   "data_as_of": null
+  },
+  "nfl.news.google_rss": {
+   "ok": true,
+   "rows": 40,
+   "note": "per-player/team queries, last 48h",
+   "checked_at": "2026-12-17T23:57:58+00:00",
+   "data_as_of": null
+  },
+  "nfl.news.league_feeds": {
+   "ok": true,
+   "rows": 116,
+   "note": "",
+   "checked_at": "2026-12-17T23:57:58+00:00",
+   "data_as_of": null
+  },
+  "nfl.open_meteo.forecast": {
+   "ok": true,
+   "rows": 10,
+   "note": "outdoor venues only",
+   "checked_at": "2026-12-17T23:57:23+00:00",
+   "data_as_of": null
+  },
+  "nba.espn.injuries": {
+   "ok": true,
+   "rows": 108,
+   "note": "",
+   "checked_at": "2026-12-17T23:58:01+00:00",
+   "data_as_of": null
+  },
+  "nba.news.google_rss": {
+   "ok": true,
+   "rows": 40,
+   "note": "per-player/team queries, last 48h",
+   "checked_at": "2026-12-17T23:58:31+00:00",
+   "data_as_of": null
+  },
+  "nba.news.league_feeds": {
+   "ok": true,
+   "rows": 86,
+   "note": "",
+   "checked_at": "2026-12-17T23:58:31+00:00",
+   "data_as_of": null
+  }
+ },
+ "warnings": []
+}
