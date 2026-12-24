@@ -3,70 +3,70 @@
   "ok": true,
   "rows": 17,
   "note": "upcoming events",
-  "checked_at": "2026-12-24T19:41:32+00:00",
+  "checked_at": "2026-12-24T21:25:01+00:00",
   "data_as_of": null
  },
  "nfl.espn.odds": {
   "ok": true,
   "rows": 204,
   "note": "",
-  "checked_at": "2026-12-24T19:41:39+00:00",
+  "checked_at": "2026-12-24T21:25:07+00:00",
   "data_as_of": null
  },
  "nfl.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-24T19:41:42+00:00",
+  "checked_at": "2026-12-24T21:25:09+00:00",
   "data_as_of": null
  },
  "nfl.kalshi.moneyline": {
   "ok": true,
   "rows": 32,
   "note": "",
-  "checked_at": "2026-12-24T19:41:42+00:00",
+  "checked_at": "2026-12-24T21:25:09+00:00",
   "data_as_of": null
  },
  "nfl.espn.props": {
   "ok": true,
   "rows": 331,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-24T19:41:47+00:00",
+  "checked_at": "2026-12-24T21:25:14+00:00",
   "data_as_of": null
  },
  "nba.espn.schedule": {
   "ok": true,
   "rows": 13,
   "note": "upcoming events",
-  "checked_at": "2026-12-24T19:41:48+00:00",
+  "checked_at": "2026-12-24T21:25:15+00:00",
   "data_as_of": null
  },
  "nba.espn.odds": {
   "ok": true,
   "rows": 60,
   "note": "",
-  "checked_at": "2026-12-24T19:41:53+00:00",
+  "checked_at": "2026-12-24T21:25:20+00:00",
   "data_as_of": null
  },
  "nba.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-24T19:41:54+00:00",
+  "checked_at": "2026-12-24T21:25:21+00:00",
   "data_as_of": null
  },
  "nba.kalshi.moneyline": {
   "ok": true,
   "rows": 26,
   "note": "",
-  "checked_at": "2026-12-24T19:41:54+00:00",
+  "checked_at": "2026-12-24T21:25:21+00:00",
   "data_as_of": null
  },
  "nba.espn.props": {
   "ok": true,
-  "rows": 280,
+  "rows": 289,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-24T19:42:00+00:00",
+  "checked_at": "2026-12-24T21:25:27+00:00",
   "data_as_of": null
  },
  "nfl.espn.injuries": {
