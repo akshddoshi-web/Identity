@@ -1,121 +1,121 @@
 {
  "nfl.espn.schedule": {
   "ok": true,
-  "rows": 15,
+  "rows": 14,
   "note": "upcoming events",
-  "checked_at": "2026-12-26T20:17:46+00:00",
+  "checked_at": "2026-12-26T23:55:35+00:00",
   "data_as_of": null
  },
  "nfl.espn.odds": {
   "ok": true,
-  "rows": 180,
+  "rows": 162,
   "note": "",
-  "checked_at": "2026-12-26T20:17:52+00:00",
+  "checked_at": "2026-12-26T23:55:41+00:00",
   "data_as_of": null
  },
  "nfl.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-26T20:17:54+00:00",
+  "checked_at": "2026-12-26T23:55:43+00:00",
   "data_as_of": null
  },
  "nfl.kalshi.moneyline": {
   "ok": true,
-  "rows": 26,
+  "rows": 24,
   "note": "",
-  "checked_at": "2026-12-26T20:17:54+00:00",
+  "checked_at": "2026-12-26T23:55:43+00:00",
   "data_as_of": null
  },
  "nfl.espn.props": {
   "ok": true,
-  "rows": 790,
+  "rows": 757,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-26T20:18:07+00:00",
+  "checked_at": "2026-12-26T23:55:56+00:00",
   "data_as_of": null
  },
  "nba.espn.schedule": {
   "ok": true,
-  "rows": 23,
+  "rows": 20,
   "note": "upcoming events",
-  "checked_at": "2026-12-26T20:18:08+00:00",
+  "checked_at": "2026-12-26T23:55:58+00:00",
   "data_as_of": null
  },
  "nba.espn.odds": {
   "ok": true,
-  "rows": 84,
+  "rows": 60,
   "note": "",
-  "checked_at": "2026-12-26T20:18:16+00:00",
+  "checked_at": "2026-12-26T23:56:05+00:00",
   "data_as_of": null
  },
  "nba.actionnetwork.odds": {
   "ok": false,
   "rows": 0,
   "note": "",
-  "checked_at": "2026-12-26T20:18:18+00:00",
+  "checked_at": "2026-12-26T23:56:06+00:00",
   "data_as_of": null
  },
  "nba.kalshi.moneyline": {
   "ok": true,
-  "rows": 46,
+  "rows": 40,
   "note": "",
-  "checked_at": "2026-12-26T20:18:18+00:00",
+  "checked_at": "2026-12-26T23:56:06+00:00",
   "data_as_of": null
  },
  "nba.espn.props": {
   "ok": true,
-  "rows": 463,
+  "rows": 279,
   "note": "DraftKings lines; prices not published",
-  "checked_at": "2026-12-26T20:18:30+00:00",
+  "checked_at": "2026-12-26T23:56:16+00:00",
   "data_as_of": null
  },
  "nfl.espn.injuries": {
   "ok": true,
   "rows": 800,
   "note": "",
-  "checked_at": "2026-12-22T21:39:24+00:00",
+  "checked_at": "2026-12-26T23:56:29+00:00",
   "data_as_of": null
  },
  "nfl.news.google_rss": {
   "ok": true,
-  "rows": 39,
+  "rows": 40,
   "note": "per-player/team queries, last 48h",
-  "checked_at": "2026-12-22T21:40:00+00:00",
+  "checked_at": "2026-12-26T23:57:00+00:00",
   "data_as_of": null
  },
  "nfl.news.league_feeds": {
   "ok": true,
   "rows": 116,
   "note": "",
-  "checked_at": "2026-12-22T21:40:00+00:00",
+  "checked_at": "2026-12-26T23:57:01+00:00",
   "data_as_of": null
  },
  "nfl.open_meteo.forecast": {
   "ok": true,
-  "rows": 9,
+  "rows": 7,
   "note": "outdoor venues only",
-  "checked_at": "2026-12-22T21:39:24+00:00",
+  "checked_at": "2026-12-26T23:56:29+00:00",
   "data_as_of": null
  },
  "nba.espn.injuries": {
   "ok": true,
-  "rows": 115,
+  "rows": 108,
   "note": "",
-  "checked_at": "2026-12-22T21:40:03+00:00",
+  "checked_at": "2026-12-26T23:57:04+00:00",
   "data_as_of": null
  },
  "nba.news.google_rss": {
   "ok": true,
   "rows": 40,
   "note": "per-player/team queries, last 48h",
-  "checked_at": "2026-12-22T21:40:33+00:00",
+  "checked_at": "2026-12-26T23:57:30+00:00",
   "data_as_of": null
  },
  "nba.news.league_feeds": {
   "ok": true,
   "rows": 86,
   "note": "",
-  "checked_at": "2026-12-22T21:40:33+00:00",
+  "checked_at": "2026-12-26T23:57:31+00:00",
   "data_as_of": null
  }
 }
