@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T23:32:57+00:00",
- "generated_at_et": "Mon Dec 28 06:32 PM ET",
+ "generated_at": "2026-12-29T22:20:51+00:00",
+ "generated_at_et": "Tue Dec 29 05:20 PM ET",
  "mode": "recheck",
  "paper_mode": true,
  "bankroll": 12767.63,
@@ -12,19 +12,19 @@
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -1.9% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -1.0% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 20%-45% band has edge -0.6% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 20%-45% band has edge -0.3% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "LONG SHOT": {
      "bet": null,
      "message": "NO LONG SHOT TODAY",
-     "reason": "best candidate in the 3%-15% band has edge +0.1% over its break-even \u2014 below the 1% threshold; nothing is forced",
+     "reason": "best candidate in the 3%-15% band has edge -0.2% over its break-even \u2014 below the 1% threshold; nothing is forced",
      "best_candidates_considered": 0
     }
    },
@@ -43,305 +43,29 @@
      "weather",
      "h2h"
     ],
-    "trained_through": "2026-12-21",
+    "trained_through": "2026-12-28",
     "note": "model weight is 0 in every market: bets below come only from price differences between books (line shopping), never from the model's opinion"
    },
    "shadow_props": {
     "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
-    "rows": [
-     {
-      "player": "Chris Manhertz",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.0,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tay Martin",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.002,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Patrick Ricard",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.004,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Thomas Fidone II",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.004,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Jalin Hyatt",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.004,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Brock Wright",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.005,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tyler Conklin",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.006,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Jacob Saylors",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.007,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Isiah Pacheco",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.02,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "J.J. McCarthy",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.023,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tyrone Tracy Jr.",
-      "team": "NYG",
-      "market": "rush_att",
-      "line": 6.5,
-      "p_over_sim": 0.027,
-      "sim_median": 3.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Sione Vaki",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.038,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tyrone Tracy Jr.",
-      "team": "NYG",
-      "market": "rush_rec_yds",
-      "line": 36.5,
-      "p_over_sim": 0.055,
-      "sim_median": 12.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Xavier Gipson",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.086,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tyrone Tracy Jr.",
-      "team": "NYG",
-      "market": "receptions",
-      "line": 1.5,
-      "p_over_sim": 0.09,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Jared Goff",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.115,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "J.J. McCarthy",
-      "team": "NYG",
-      "market": "rush_att",
-      "line": 2.5,
-      "p_over_sim": 0.884,
-      "sim_median": 5.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Jared Goff",
-      "team": "DET",
-      "market": "rush_yds",
-      "line": 3.5,
-      "p_over_sim": 0.876,
-      "sim_median": 19.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Malachi Fields",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.134,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tyrone Tracy Jr.",
-      "team": "NYG",
-      "market": "rec_yds",
-      "line": 9.5,
-      "p_over_sim": 0.136,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tyrone Tracy Jr.",
-      "team": "NYG",
-      "market": "rush_yds",
-      "line": 22.5,
-      "p_over_sim": 0.143,
-      "sim_median": 9.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Sam LaPorta",
-      "team": "DET",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.154,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Tyrone Tracy Jr.",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.162,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Jahmyr Gibbs",
-      "team": "DET",
-      "market": "receptions",
-      "line": 4.5,
-      "p_over_sim": 0.168,
-      "sim_median": 3.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     },
-     {
-      "player": "Devin Singletary",
-      "team": "NYG",
-      "market": "anytime_td",
-      "line": NaN,
-      "p_over_sim": 0.192,
-      "sim_median": 0.0,
-      "game_key": "NFL_20261228_NYG_DET",
-      "book": "draftkings",
-      "price": "not published (assumed -110)"
-     }
-    ]
+    "rows": []
    },
-   "flags_checked": 944
+   "flags_checked": 880
   },
   "NBA": {
    "league": "NBA",
-   "n_games": 13,
+   "n_games": 15,
    "tiers": {
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -2.3% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -2.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 20%-45% band has edge -0.1% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 20%-45% band has edge -0.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "LONG SHOT": {
@@ -360,29 +84,31 @@
     "feature_groups": [
      "base",
      "style",
+     "fatigue",
      "altitude",
+     "motivation",
      "h2h"
     ],
-    "trained_through": "2026-12-21",
+    "trained_through": "2026-12-28",
     "note": "model weight is 0 in every market: bets below come only from price differences between books (line shopping), never from the model's opinion"
    },
    "shadow_props": {
     "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
     "rows": []
    },
-   "flags_checked": 206
+   "flags_checked": 358
   }
  },
  "disclaimer": "Probabilities, not guarantees. Paper mode: nothing here is a real wager.",
  "backtest": {
   "NFL": {
    "verdicts": [
-    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.6078 vs market 0.6078; model alone 0.6433). Edges in this market should be treated as noise.",
-    "moneyline: the model on its own is worse than the market by 0.0356 log loss.",
-    "spread: did NOT beat the no-vig closing line out of sample (final 0.6923 vs market 0.6923; model alone 0.7057). Edges in this market should be treated as noise.",
+    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.6070 vs market 0.6070; model alone 0.6428). Edges in this market should be treated as noise.",
+    "moneyline: the model on its own is worse than the market by 0.0358 log loss.",
+    "spread: did NOT beat the no-vig closing line out of sample (final 0.6922 vs market 0.6922; model alone 0.7056). Edges in this market should be treated as noise.",
     "spread: the model on its own is worse than the market by 0.0134 log loss.",
-    "total: did NOT beat the no-vig closing line out of sample (final 0.6930 vs market 0.6930; model alone 0.6972). Edges in this market should be treated as noise.",
-    "total: the model on its own is worse than the market by 0.0042 log loss.",
+    "total: did NOT beat the no-vig closing line out of sample (final 0.6929 vs market 0.6929; model alone 0.6970). Edges in this market should be treated as noise.",
+    "total: the model on its own is worse than the market by 0.0040 log loss.",
     "No historical bets cleared the edge threshold: the model never disagreed with the close enough to act."
    ],
    "test_seasons": [
@@ -403,16 +129,16 @@
     "motivation",
     "altitude"
    ],
-   "generated_at": "2026-12-22T18:10:57"
+   "generated_at": "2026-12-29T18:48:28"
   },
   "NBA": {
    "verdicts": [
-    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.5834 vs market 0.5834; model alone 0.6186). Edges in this market should be treated as noise.",
-    "moneyline: the model on its own is worse than the market by 0.0352 log loss.",
-    "spread: did NOT beat the no-vig closing line out of sample (final 0.6925 vs market 0.6925; model alone 0.6948). Edges in this market should be treated as noise.",
-    "spread: the model on its own is worse than the market by 0.0023 log loss.",
-    "total: did NOT beat the no-vig closing line out of sample (final 0.6929 vs market 0.6929; model alone 0.6960). Edges in this market should be treated as noise.",
-    "total: the model on its own is worse than the market by 0.0031 log loss.",
+    "moneyline: did NOT beat the no-vig closing line out of sample (final 0.5840 vs market 0.5840; model alone 0.6164). Edges in this market should be treated as noise.",
+    "moneyline: the model on its own is worse than the market by 0.0324 log loss.",
+    "spread: did NOT beat the no-vig closing line out of sample (final 0.6925 vs market 0.6925; model alone 0.6943). Edges in this market should be treated as noise.",
+    "spread: the model on its own is worse than the market by 0.0018 log loss.",
+    "total: did NOT beat the no-vig closing line out of sample (final 0.6929 vs market 0.6929; model alone 0.6953). Edges in this market should be treated as noise.",
+    "total: the model on its own is worse than the market by 0.0024 log loss.",
     "No historical bets cleared the edge threshold: the model never disagreed with the close enough to act."
    ],
    "test_seasons": [
@@ -421,135 +147,135 @@
    ],
    "kept_groups": [
     "style",
+    "fatigue",
     "altitude",
+    "motivation",
     "h2h"
    ],
    "dropped_groups": [
-    "efficiency",
-    "fatigue",
-    "motivation"
+    "efficiency"
    ],
-   "generated_at": "2026-12-22T18:14:27"
+   "generated_at": "2026-12-29T18:50:36"
   }
  },
  "freshness": {
   "nfl.espn.schedule": {
    "ok": true,
-   "rows": 17,
+   "rows": 16,
    "note": "upcoming events",
-   "checked_at": "2026-12-28T23:32:30+00:00",
+   "checked_at": "2026-12-29T22:20:19+00:00",
    "data_as_of": null
   },
   "nfl.espn.odds": {
    "ok": true,
-   "rows": 204,
+   "rows": 192,
    "note": "",
-   "checked_at": "2026-12-28T23:32:36+00:00",
+   "checked_at": "2026-12-29T22:20:25+00:00",
    "data_as_of": null
   },
   "nfl.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-12-28T23:32:38+00:00",
+   "checked_at": "2026-12-29T22:20:27+00:00",
    "data_as_of": null
   },
   "nfl.kalshi.moneyline": {
    "ok": true,
-   "rows": 32,
+   "rows": 30,
    "note": "",
-   "checked_at": "2026-12-28T23:32:38+00:00",
+   "checked_at": "2026-12-29T22:20:27+00:00",
    "data_as_of": null
   },
   "nfl.espn.props": {
-   "ok": true,
-   "rows": 78,
+   "ok": false,
+   "rows": 0,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-12-28T23:32:39+00:00",
+   "checked_at": "2026-12-29T22:20:27+00:00",
    "data_as_of": null
   },
   "nba.espn.schedule": {
    "ok": true,
-   "rows": 19,
+   "rows": 24,
    "note": "upcoming events",
-   "checked_at": "2026-12-28T23:32:40+00:00",
+   "checked_at": "2026-12-29T22:20:28+00:00",
    "data_as_of": null
   },
   "nba.espn.odds": {
    "ok": true,
-   "rows": 72,
+   "rows": 108,
    "note": "",
-   "checked_at": "2026-12-28T23:32:47+00:00",
+   "checked_at": "2026-12-29T22:20:37+00:00",
    "data_as_of": null
   },
   "nba.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-12-28T23:32:48+00:00",
+   "checked_at": "2026-12-29T22:20:38+00:00",
    "data_as_of": null
   },
   "nba.kalshi.moneyline": {
    "ok": true,
-   "rows": 38,
+   "rows": 48,
    "note": "",
-   "checked_at": "2026-12-28T23:32:48+00:00",
+   "checked_at": "2026-12-29T22:20:38+00:00",
    "data_as_of": null
   },
   "nba.espn.props": {
    "ok": true,
-   "rows": 331,
+   "rows": 656,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-12-28T23:32:56+00:00",
+   "checked_at": "2026-12-29T22:20:50+00:00",
    "data_as_of": null
   },
   "nfl.espn.injuries": {
    "ok": true,
    "rows": 800,
    "note": "",
-   "checked_at": "2026-12-28T23:33:11+00:00",
+   "checked_at": "2026-12-29T22:21:09+00:00",
    "data_as_of": null
   },
   "nfl.news.google_rss": {
    "ok": true,
-   "rows": 40,
+   "rows": 38,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-12-28T23:33:47+00:00",
+   "checked_at": "2026-12-29T22:21:46+00:00",
    "data_as_of": null
   },
   "nfl.news.league_feeds": {
    "ok": true,
    "rows": 116,
    "note": "",
-   "checked_at": "2026-12-28T23:33:48+00:00",
+   "checked_at": "2026-12-29T22:21:46+00:00",
    "data_as_of": null
   },
   "nfl.open_meteo.forecast": {
    "ok": true,
-   "rows": 11,
+   "rows": 12,
    "note": "outdoor venues only",
-   "checked_at": "2026-12-28T23:33:10+00:00",
+   "checked_at": "2026-12-29T22:21:08+00:00",
    "data_as_of": null
   },
   "nba.espn.injuries": {
    "ok": true,
-   "rows": 111,
+   "rows": 118,
    "note": "",
-   "checked_at": "2026-12-28T23:33:51+00:00",
+   "checked_at": "2026-12-29T22:21:49+00:00",
    "data_as_of": null
   },
   "nba.news.google_rss": {
    "ok": true,
    "rows": 40,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-12-28T23:34:20+00:00",
+   "checked_at": "2026-12-29T22:22:19+00:00",
    "data_as_of": null
   },
   "nba.news.league_feeds": {
    "ok": true,
    "rows": 86,
    "note": "",
-   "checked_at": "2026-12-28T23:34:20+00:00",
+   "checked_at": "2026-12-29T22:22:19+00:00",
    "data_as_of": null
   }
  },
