@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T22:20:51+00:00",
- "generated_at_et": "Tue Dec 29 05:20 PM ET",
+ "generated_at": "2026-12-30T22:21:41+00:00",
+ "generated_at_et": "Wed Dec 30 05:21 PM ET",
  "mode": "recheck",
  "paper_mode": true,
  "bankroll": 12767.63,
@@ -12,19 +12,19 @@
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -1.0% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -1.5% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 20%-45% band has edge -0.3% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 20%-45% band has edge -0.4% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "LONG SHOT": {
      "bet": null,
      "message": "NO LONG SHOT TODAY",
-     "reason": "best candidate in the 3%-15% band has edge -0.2% over its break-even \u2014 below the 1% threshold; nothing is forced",
+     "reason": "best candidate in the 3%-15% band has edge +0.0% over its break-even \u2014 below the 1% threshold; nothing is forced",
      "best_candidates_considered": 0
     }
    },
@@ -48,9 +48,285 @@
    },
    "shadow_props": {
     "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
-    "rows": []
+    "rows": [
+     {
+      "player": "Rasheen Ali",
+      "team": "BAL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Cam Grandy",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.002,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Andrei Iosivas",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.01,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jack Endries",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.016,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jacoby Brissett",
+      "team": "BAL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.02,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Tahj Brooks",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.023,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Ja'Kobi Lane",
+      "team": "BAL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.03,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mark Andrews",
+      "team": "BAL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.031,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Tee Higgins",
+      "team": "CIN",
+      "market": "rec_yds",
+      "line": 70.5,
+      "p_over_sim": 0.101,
+      "sim_median": 27.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Elijah Sarratt",
+      "team": "BAL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.117,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Tee Higgins",
+      "team": "CIN",
+      "market": "receptions",
+      "line": 4.5,
+      "p_over_sim": 0.118,
+      "sim_median": 2.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Drew Sample",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.129,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Dohnte Meyers",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.129,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Mike Gesicki",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.135,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Chase Brown",
+      "team": "CIN",
+      "market": "rush_att",
+      "line": 11.5,
+      "p_over_sim": 0.162,
+      "sim_median": 8.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Ja'Kobi Lane",
+      "team": "BAL",
+      "market": "receptions",
+      "line": 3.5,
+      "p_over_sim": 0.179,
+      "sim_median": 2.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "market": "rush_yds",
+      "line": 7.5,
+      "p_over_sim": 0.811,
+      "sim_median": 19.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Andrei Iosivas",
+      "team": "CIN",
+      "market": "receptions",
+      "line": 1.5,
+      "p_over_sim": 0.202,
+      "sim_median": 1.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "market": "pass_cmp",
+      "line": 25.5,
+      "p_over_sim": 0.204,
+      "sim_median": 21.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Josh Cuevas",
+      "team": "BAL",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.22,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Colbie Young",
+      "team": "CIN",
+      "market": "anytime_td",
+      "line": NaN,
+      "p_over_sim": 0.221,
+      "sim_median": 0.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Jacoby Brissett",
+      "team": "BAL",
+      "market": "rush_yds",
+      "line": 8.5,
+      "p_over_sim": 0.778,
+      "sim_median": 19.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Chase Brown",
+      "team": "CIN",
+      "market": "receptions",
+      "line": 3.5,
+      "p_over_sim": 0.229,
+      "sim_median": 2.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Chase Brown",
+      "team": "CIN",
+      "market": "rush_rec_yds",
+      "line": 71.5,
+      "p_over_sim": 0.232,
+      "sim_median": 52.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     },
+     {
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "market": "pass_yds",
+      "line": 282.5,
+      "p_over_sim": 0.263,
+      "sim_median": 234.0,
+      "game_key": "NFL_20261231_BAL_CIN",
+      "book": "draftkings",
+      "price": "not published (assumed -110)"
+     }
+    ]
    },
-   "flags_checked": 880
+   "flags_checked": 986
   },
   "NBA": {
    "league": "NBA",
@@ -59,13 +335,13 @@
     "SAFE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 55%-100% band has edge -2.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 55%-100% band has edge -1.9% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "MODERATE": {
      "bet": null,
      "message": "NO BET",
-     "reason": "best candidate in the 20%-45% band has edge -0.2% over its break-even \u2014 below the 2% threshold; nothing is forced",
+     "reason": "best candidate in the 20%-45% band has edge -0.4% over its break-even \u2014 below the 2% threshold; nothing is forced",
      "best_candidates_considered": 0
     },
     "LONG SHOT": {
@@ -96,7 +372,7 @@
     "status": "SHADOW ONLY \u2014 tracked for calibration, not recommended (no free prop prices; model unproven vs prop markets)",
     "rows": []
    },
-   "flags_checked": 358
+   "flags_checked": 329
   }
  },
  "disclaimer": "Probabilities, not guarantees. Paper mode: nothing here is a real wager.",
@@ -163,119 +439,119 @@
    "ok": true,
    "rows": 16,
    "note": "upcoming events",
-   "checked_at": "2026-12-29T22:20:19+00:00",
+   "checked_at": "2026-12-30T22:21:11+00:00",
    "data_as_of": null
   },
   "nfl.espn.odds": {
    "ok": true,
    "rows": 192,
    "note": "",
-   "checked_at": "2026-12-29T22:20:25+00:00",
+   "checked_at": "2026-12-30T22:21:17+00:00",
    "data_as_of": null
   },
   "nfl.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-12-29T22:20:27+00:00",
+   "checked_at": "2026-12-30T22:21:19+00:00",
    "data_as_of": null
   },
   "nfl.kalshi.moneyline": {
    "ok": true,
    "rows": 30,
    "note": "",
-   "checked_at": "2026-12-29T22:20:27+00:00",
+   "checked_at": "2026-12-30T22:21:19+00:00",
    "data_as_of": null
   },
   "nfl.espn.props": {
-   "ok": false,
-   "rows": 0,
+   "ok": true,
+   "rows": 81,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-12-29T22:20:27+00:00",
+   "checked_at": "2026-12-30T22:21:20+00:00",
    "data_as_of": null
   },
   "nba.espn.schedule": {
    "ok": true,
-   "rows": 24,
+   "rows": 21,
    "note": "upcoming events",
-   "checked_at": "2026-12-29T22:20:28+00:00",
+   "checked_at": "2026-12-30T22:21:21+00:00",
    "data_as_of": null
   },
   "nba.espn.odds": {
    "ok": true,
-   "rows": 108,
+   "rows": 66,
    "note": "",
-   "checked_at": "2026-12-29T22:20:37+00:00",
+   "checked_at": "2026-12-30T22:21:29+00:00",
    "data_as_of": null
   },
   "nba.actionnetwork.odds": {
    "ok": false,
    "rows": 0,
    "note": "",
-   "checked_at": "2026-12-29T22:20:38+00:00",
+   "checked_at": "2026-12-30T22:21:30+00:00",
    "data_as_of": null
   },
   "nba.kalshi.moneyline": {
    "ok": true,
-   "rows": 48,
+   "rows": 42,
    "note": "",
-   "checked_at": "2026-12-29T22:20:38+00:00",
+   "checked_at": "2026-12-30T22:21:30+00:00",
    "data_as_of": null
   },
   "nba.espn.props": {
    "ok": true,
-   "rows": 656,
+   "rows": 477,
    "note": "DraftKings lines; prices not published",
-   "checked_at": "2026-12-29T22:20:50+00:00",
+   "checked_at": "2026-12-30T22:21:40+00:00",
    "data_as_of": null
   },
   "nfl.espn.injuries": {
    "ok": true,
    "rows": 800,
    "note": "",
-   "checked_at": "2026-12-29T22:21:09+00:00",
+   "checked_at": "2026-12-30T22:22:02+00:00",
    "data_as_of": null
   },
   "nfl.news.google_rss": {
    "ok": true,
-   "rows": 38,
+   "rows": 40,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-12-29T22:21:46+00:00",
+   "checked_at": "2026-12-30T22:22:40+00:00",
    "data_as_of": null
   },
   "nfl.news.league_feeds": {
    "ok": true,
    "rows": 116,
    "note": "",
-   "checked_at": "2026-12-29T22:21:46+00:00",
+   "checked_at": "2026-12-30T22:22:40+00:00",
    "data_as_of": null
   },
   "nfl.open_meteo.forecast": {
    "ok": true,
    "rows": 12,
    "note": "outdoor venues only",
-   "checked_at": "2026-12-29T22:21:08+00:00",
+   "checked_at": "2026-12-30T22:22:01+00:00",
    "data_as_of": null
   },
   "nba.espn.injuries": {
    "ok": true,
-   "rows": 118,
+   "rows": 119,
    "note": "",
-   "checked_at": "2026-12-29T22:21:49+00:00",
+   "checked_at": "2026-12-30T22:22:44+00:00",
    "data_as_of": null
   },
   "nba.news.google_rss": {
    "ok": true,
    "rows": 40,
    "note": "per-player/team queries, last 48h",
-   "checked_at": "2026-12-29T22:22:19+00:00",
+   "checked_at": "2026-12-30T22:23:14+00:00",
    "data_as_of": null
   },
   "nba.news.league_feeds": {
    "ok": true,
    "rows": 86,
    "note": "",
-   "checked_at": "2026-12-29T22:22:19+00:00",
+   "checked_at": "2026-12-30T22:23:14+00:00",
    "data_as_of": null
   }
  },
